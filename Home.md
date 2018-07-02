@@ -1,5 +1,5 @@
 Welcome to the tunaSupply wiki!
-This page is dedicated to educate the Kenyan people on how "tuneSupply" works....
+This page is dedicated to educate the Kenyan people on how "tunaSupply" works....
 
 Or what are wikis!?!?!
 
